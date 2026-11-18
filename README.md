@@ -4,7 +4,7 @@ I build digital products from idea to launch, moving between product, design and
 
 **Available from December 2026** for long-term clients, agency partnerships and multi-month projects. CV at [cv.himynameishonza.com](https://cv.himynameishonza.com).
 
-## Things I’ve shipped
+## Recently shipped
 
 | Project | What it is |
 | --- | --- |
