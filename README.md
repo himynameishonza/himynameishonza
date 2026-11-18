@@ -1,20 +1,27 @@
-<h1 align="center">Hi 👋, my name is Honza</h1>
-<h3 align="center">A passionate frontend developer & UI designer from Czech republic</h3>
-<h5 align="center">Member of <a href="https://github.com/melody-labs">@melody-labs</a></h5>
-<p align="center"><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=himynameishonza&" alt="himynameishonza" /></p>
+<a href="https://himynameishonza.com"><img src="assets/banner.png" alt="Hi, I’m Honza. Product, design and code. Based in Prague." width="100%" /></a>
 
-<p align="center">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</p>
+I build digital products from idea to launch, moving between product, design and code and keeping the whole picture in view. 18+ years of it, from data visualization at Radio Free Europe/Radio Liberty and enterprise frontend at Citrix to autonomous AI pipelines today.
 
-<h3 align="center">🚀 My current power combo</h3>
-<p align="center">React · Next.js · Tailwind CSS · Headless UI · Sanity CMS · Vercel</p>
+**Available from December 2026** for long-term clients, agency partnerships and multi-month projects. CV at [cv.himynameishonza.com](https://cv.himynameishonza.com).
 
-<h3 align="center">🎓 Learning right now</h3>
-<p align="center">Unity · C# · Three.js · React Native</p>
+## Things I’ve shipped
 
-<h3 align="center">🏖️ Just for fun</h3>
-<p align="center">Generative art with canvas & JS ➡️ <a href="https://playground.himynameishonza.com/generative-art">Check out my playground</a></p>
+| Project | What it is |
+| --- | --- |
+| [**Pražská spoušť**](https://www.prazskaspoust.cz) | A daily Czech news podcast produced end to end by an AI pipeline: Claude and GPT write and edit, ElevenLabs voices, ffmpeg mixes. |
+| [**Clona**](https://clona.show) | The same idea for photography: a weekly news podcast with cross-language clustering and an automatic pronunciation check. |
+| [**STACKED**](https://firward.himynameishonza.com/stacked) | A fast 1v1 arcade game for macOS, Windows and Roblox, shipped without writing a single line of code myself. |
+| [**Surviving Friday**](https://firward.himynameishonza.com/surviving-friday) | A dark-comedy text adventure in Godot 4 with 50 endings and a headless test that plays every route. |
+| [**E.ON Navigátor úspor**](https://navigatoruspor.eon.cz) | An energy-savings tool for homeowners, built with the [Vorian](https://vorian.cz) team. |
 
-<p align="center">⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯</p>
+## Toolbox
 
-<p align="center"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=himynameishonza&show_icons=true&locale=en&layout=compact" alt="himynameishonza" /></p>
+React · Next.js · TypeScript · React Native · Tailwind CSS · Payload CMS · Godot · LLM pipelines (Anthropic, OpenAI) · ElevenLabs · ffmpeg · Docker · Vercel
 
+## Why so quiet here?
+
+Most of my work lives in private repositories: client projects and my own products. The live sites above are the best way to see it, and I’m happy to walk you through the code behind any of them.
+
+## Elsewhere
+
+[Website](https://himynameishonza.com) · [CV](https://cv.himynameishonza.com) · [LinkedIn](https://www.linkedin.com/in/jan-radl/) · [Venku zase prší](https://venkuzaseprsi.cz) (blog, in Czech)
